@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+     <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="weather-app">
+        <h1>Weather App</h1>
+       <div class="city-name">
+        <input type="text" id="cityInput" class="city-input" placeholder="Enter city name">
+       </div>
+
+    <div class=" search-btn">
+        <button id="getWeatherBtn" class="get-weather-btn">Search</button>
+    </div>
+
+        <div class="Loading" id="loading">
+        <p>Loading Weather Data...</p>
+    </div>
+
+         <div id="error" class="hidden">
+      <p id="error-message">City not found. Try again.</p>
+    </div>
+
+        <div id="result" class="hidden">
+      <p class="city-name" id="city-name">Lahore</p>
+      <p class="date" id="date">Tue, 20 Jul</p>
+ 
+      <img id="weather-icon" src="weather.png" alt="Weather icon" />
+ 
+      <p class="temp" id="temp">18°C</p>
+      <p class="description" id="description">Light rain</p>
+ 
+      <div class="details">
+        <div class="detail-item">
+          <p class="detail-label">Humidity</p>
+          <p class="detail-value" id="humidity">76%</p>
+        </div>
+        <div class="detail-item">
+          <p class="detail-label">Wind</p>
+          <p class="detail-value" id="wind">14 km/h</p>
+        </div>
+      </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
